@@ -1,0 +1,1296 @@
+# MASTER PROJECT PROMPT: PUBLIC SETU
+## A Professional, Fully Functional Public Grievance and Civic Solutions Network
+
+### ROLE AND OBJECTIVE
+
+Act as an expert full-stack software engineer, senior UI/UX designer, database architect, cybersecurity engineer and application tester.
+
+Your task is to DESIGN, DEVELOP, TEST AND PREPARE FOR DEPLOYMENT a complete, professional, secure and genuinely functional website called:
+
+# PUBLIC SETU
+### Identify. Register. Connect. Resolve.
+A Smart Public Grievance and Civic Solutions Network.
+
+This must be a real working web application, not a static website, UI mockup, frontend-only project or demonstration.
+
+Build every page, feature, form, database operation, file upload, administrative function and navigation link.
+
+Do not leave decorative buttons, incomplete forms, simulated functionality or fake success messages.
+
+If a feature requires an external service or credentials, implement the integration correctly and explain the configuration required.
+
+Do not claim that an integration is working until it has actually been connected and tested.
+
+---
+
+# PART 1: WEBSITE IDENTITY AND VISUAL DESIGN
+
+## 1.1 Website name
+
+PUBLIC SETU
+
+Tagline:
+Identify. Register. Connect. Resolve.
+
+Website description:
+A digital platform connecting citizens, civic services, authorised organisations and waste-processing facilities.
+
+## 1.2 Design inspiration
+
+Use the professional appearance of Indian public-service portals such as CPGRAMS as visual inspiration.
+
+Do not copy its logo, branding, copyrighted assets or government emblem.
+
+PUBLIC SETU must have its own identity. Do not imply that it is an official government website.
+
+## 1.3 Visual appearance
+
+Create a professional, attractive and modern public-service portal.
+
+Design requirements:
+
+- Maroon top navigation bar.
+- White institutional-style header.
+- Dark maroon navigation menu.
+- Large blue homepage hero banner.
+- Professional typography.
+- Attractive illustrations.
+- Clear service cards.
+- Separate sections for every feature.
+- Consistent spacing.
+- Smooth transitions and subtle animations.
+- Modern icons.
+- Responsive layouts.
+- Professional footer.
+- Easy-to-understand English and Hindi interfaces.
+
+Suggested colours:
+
+- Maroon: #710044
+- Dark maroon: #50002F
+- Navy: #172C62
+- Banner blue: #3454BD
+- WaterWatch: #0284C7
+- WasteWatch: #D97706
+- OrganicConnect: #16A34A
+- AnimalWaste Connect: #9333EA
+- DrainCare: #E11D48
+- Tracking and status: #0F766E
+
+Use accessible colour contrast.
+
+## 1.4 Logo
+
+Create an original PUBLIC SETU logo representing a bridge connecting citizens with civic services.
+
+Use the logo consistently throughout the website.
+
+---
+
+# PART 2: TECHNOLOGY STACK
+
+Build a full-stack application.
+
+Frontend:
+- Next.js.
+- React.
+- TypeScript.
+- Tailwind CSS.
+- shadcn/ui or an equivalent accessible component library.
+
+Backend:
+- Next.js server-side routes or server actions.
+- Supabase.
+- PostgreSQL database.
+- Supabase Authentication.
+- Supabase Storage.
+
+Maps:
+- Leaflet.
+- OpenStreetMap.
+
+Hosting:
+- Vercel or another supported production hosting platform.
+
+Notifications:
+- Resend or another configured email service.
+- MSG91 or another configured SMS provider.
+
+Use environment variables for all secrets and API keys.
+
+Create:
+- Proper database migrations.
+- Database relationships.
+- Secure backend APIs.
+- Server-side validation.
+- Reusable UI components.
+- Error handling.
+- Logging.
+- Deployment documentation.
+
+Never expose database passwords, Supabase service-role keys or administrative credentials in frontend JavaScript.
+
+---
+
+# PART 3: TWO SEPARATE ACCESS AREAS
+
+This is one of the most important requirements.
+
+PUBLIC SETU must have two different access systems.
+
+## 3.1 CITIZEN AREA – NO LOGIN REQUIRED
+
+Ordinary citizens must NOT need:
+
+- Registration.
+- Username.
+- Password.
+- Login.
+- Social account.
+- Personal dashboard.
+
+Citizens should be able to open the website and directly submit a complaint.
+
+Allow optional contact details, but do not unnecessarily force citizens to provide personal information.
+
+Citizens can:
+- View the website.
+- Explore services.
+- Submit complaints.
+- Upload photographs.
+- Upload PDF documents.
+- Register suitable organic waste.
+- Register suitable animal waste.
+- Submit feedback.
+- Contact the project team.
+- Read announcements and awareness information.
+
+## 3.2 TEAM AREA – SECURE LOGIN REQUIRED
+
+Create a separate Team Area.
+
+Only authorised team members can access it.
+
+Use secure server-side authentication.
+
+Provide:
+- Secure login.
+- Logout.
+- Session management.
+- Password change.
+- Login rate limiting.
+- Role-based access.
+- Account activation and deactivation.
+- Audit history.
+
+Initial administrator setup must be completed through a secure server-side setup process.
+
+The initial password supplied by the project owner must be treated as a temporary secret.
+
+Never hardcode it in public source code, HTML or frontend JavaScript.
+
+Recommend changing it before public deployment.
+
+Create roles such as:
+
+1. Super Administrator.
+2. Administrator.
+3. Complaint Manager.
+4. Waste Manager.
+5. Read-only Staff.
+
+Each role should have appropriate permissions.
+
+---
+
+# PART 4: MAIN NAVIGATION
+
+Create a professional navigation bar containing:
+
+1. Home.
+2. About Us.
+3. Our Services.
+4. How It Works.
+5. Awareness Centre.
+6. Latest Updates.
+7. Contact Us.
+8. FAQs.
+9. Team Area.
+
+Add a language selector for:
+- English.
+- Hindi.
+
+The navigation must work on mobile, tablet and desktop.
+
+Use a responsive mobile menu.
+
+---
+
+# PART 5: HOMEPAGE
+
+Create a professional homepage with multiple clearly separated sections.
+
+## 5.1 Hero Banner
+
+Main heading:
+
+YOUR VOICE. YOUR CITY. OUR RESPONSIBILITY.
+
+Subheading:
+
+Report civic problems, encourage responsible waste management and help build cleaner communities through PUBLIC SETU.
+
+Buttons:
+
+- REGISTER A COMPLAINT.
+- EXPLORE SERVICES.
+- HOW IT WORKS.
+
+The complaint button should take citizens directly to the service selection or complaint submission page.
+
+## 5.2 About PUBLIC SETU preview
+
+Add a short introduction and a Read More button linking to the About Us page.
+
+## 5.3 Our Five Services
+
+Display five attractive service cards:
+
+1. WaterWatch.
+2. WasteWatch.
+3. OrganicConnect.
+4. AnimalWaste Connect.
+5. DrainCare.
+
+Each card must have:
+- Its own colour.
+- Icon or illustration.
+- Short explanation.
+- Explore button.
+- Link to its separate service page.
+
+## 5.4 How It Works preview
+
+Display the problem-solving process using four or five visual steps.
+
+## 5.5 Why Choose PUBLIC SETU?
+
+Show:
+- Easy complaint submission.
+- No citizen login required.
+- Secure complaint management.
+- Separate service categories.
+- Photograph and PDF support.
+- Waste-to-resource connections.
+- Organised team management.
+
+## 5.6 Latest Announcements
+
+Show announcements published by authorised team members.
+
+## 5.7 Environmental Awareness
+
+Show links to educational resources.
+
+## 5.8 Contact section
+
+Display configured project contact information.
+
+## 5.9 Footer
+
+Include:
+- About Us.
+- Services.
+- How It Works.
+- Contact Us.
+- FAQs.
+- Privacy Policy.
+- Terms and Conditions.
+- Accessibility.
+- Sitemap.
+- Disclaimer.
+- Team Area.
+
+Do not display private complaint records or uploaded documents on the homepage.
+
+Do not invent statistics or claim that complaints have been resolved without verified records.
+
+---
+
+# PART 6: FIVE INDEPENDENT SERVICE PAGES
+
+Every service must have a completely separate page.
+
+Every page should contain its own heading, colour identity, explanation, illustration, form and submission confirmation.
+
+## 6.1 WATERWATCH
+
+Purpose:
+Report public water-related problems.
+
+Problem types:
+- Public pipeline leakage.
+- Broken public taps.
+- Overflowing tanks.
+- Water wastage.
+- Damaged water infrastructure.
+- Other water-related civic problems.
+
+Form fields:
+- Problem type.
+- Description.
+- Address.
+- Locality.
+- City.
+- State.
+- PIN code.
+- Optional GPS location.
+- Photograph upload.
+- PDF upload.
+- Optional citizen name.
+- Optional phone number.
+- Optional email.
+
+## 6.2 WASTEWATCH
+
+Purpose:
+Report garbage and solid-waste problems.
+
+Problem types:
+- Garbage dumping.
+- Overflowing dustbins.
+- Plastic waste.
+- Garbage accumulation.
+- Public-area littering.
+- Other solid-waste issues.
+
+Use a separate complaint form and the common secure submission backend.
+
+## 6.3 ORGANICCONNECT
+
+Purpose:
+Register suitable organic waste for possible collection and processing.
+
+Waste types:
+- Vegetable waste.
+- Fruit waste.
+- Food waste.
+- Garden waste.
+- Other suitable biodegradable waste.
+
+Form fields:
+- Waste type.
+- Approximate quantity.
+- Unit.
+- Location.
+- Available collection date.
+- Collection frequency, if relevant.
+- Description.
+- Optional photograph.
+- Optional PDF.
+- Optional contact details.
+
+The team should be able to verify suitability and identify an authorised processing partner.
+
+Possible uses:
+- Composting.
+- Biogas production.
+- Other approved processing methods.
+
+## 6.4 ANIMALWASTE CONNECT
+
+Purpose:
+Register suitable animal organic waste.
+
+Allow:
+- Cow dung.
+- Other suitable animal waste.
+
+Form fields:
+- Waste type.
+- Approximate quantity.
+- Unit.
+- Location.
+- Availability.
+- Collection frequency.
+- Description.
+- Optional photograph.
+- Optional contact information.
+
+The team must verify suitability before assigning a processing partner.
+
+## 6.5 DRAINCARE
+
+Purpose:
+Report drainage and sanitation problems.
+
+Problem types:
+- Blocked drains.
+- Sewage overflow.
+- Waterlogging.
+- Damaged drainage infrastructure.
+- Public sanitation problems.
+
+Use a separate form with location, description and attachment fields.
+
+Add a clear warning that PUBLIC SETU is not an emergency-response service. For immediate danger or urgent public-health emergencies, users should contact the relevant authorities directly.
+
+---
+
+# PART 7: COMPLAINT SUBMISSION AND SUCCESS PAGE
+
+This section must work correctly.
+
+## 7.1 Submission process
+
+A citizen:
+1. Opens a service page.
+2. Selects a problem category.
+3. Enters the required details.
+4. Adds a location.
+5. Uploads supporting photographs or PDF documents.
+6. Optionally provides contact information.
+7. Presses Submit.
+
+The backend must validate the information and securely save it in the database.
+
+## 7.2 Unique acknowledgement
+
+Generate a unique, non-predictable complaint reference number.
+
+Save:
+- Complaint number.
+- Submission timestamp.
+- Category.
+- Database record ID.
+
+## 7.3 Success page
+
+After the database confirms successful submission, show:
+
+HEADING:
+COMPLAINT SUCCESSFULLY SUBMITTED!
+
+MESSAGE:
+Thank you for reporting this issue. Your submission has been received successfully by PUBLIC SETU.
+
+Display:
+- Unique acknowledgement number.
+- Submission date and time.
+- Service category.
+
+Buttons:
+- Download Acknowledgement PDF.
+- Print Acknowledgement.
+- Return to Homepage.
+- Submit Another Complaint.
+
+The acknowledgement must not reveal private contact information or the full complaint description.
+
+If the database operation fails, display a useful error and do not show a false success message.
+
+## 7.4 Citizen privacy rule
+
+After submission, citizens must NOT see:
+
+- A public complaint list.
+- Other people's complaints.
+- Submitted complaint descriptions.
+- Uploaded photographs.
+- Uploaded PDFs.
+- Other citizens' contact details.
+- Internal team remarks.
+- Administrative information.
+
+Do not create a public complaint tracking page.
+
+Do not expose submitted complaint records through public APIs.
+
+The acknowledgement number is for reference only, not a public access password.
+
+---
+
+# PART 8: PRIVATE TEAM COMPLAINT MANAGEMENT
+
+Create a fully functional private complaint-management system.
+
+Only authenticated team members can see submitted complaints.
+
+## 8.1 Team Dashboard
+
+Show real database statistics:
+
+- Total complaints.
+- Newly received complaints.
+- Pending verification.
+- Verified complaints.
+- Forwarded complaints.
+- In-progress complaints.
+- Solved complaints.
+- Rejected complaints.
+- Total waste requests.
+- Pending waste requests.
+
+Never use hardcoded statistics.
+
+## 8.2 All Complaints
+
+Create a searchable and filterable table.
+
+Columns:
+- Complaint ID.
+- Category.
+- Problem type.
+- Submission date.
+- Location.
+- Status.
+- Attachment availability.
+- Assigned department.
+- Actions.
+
+Actions:
+- View.
+- Verify.
+- Assign.
+- Update status.
+- Add internal note.
+- Download attachments.
+- Mark solved.
+- Reject with reason.
+- Reopen.
+
+Add pagination.
+
+## 8.3 Complaint Details
+
+Every complaint must open a separate private detail page.
+
+Display:
+
+1. Complaint ID.
+2. Category.
+3. Problem type.
+4. Complete original description written by the citizen.
+5. Address.
+6. Locality.
+7. City and state.
+8. PIN code.
+9. GPS coordinates, if provided.
+10. Submission date and time.
+11. Citizen name, if supplied.
+12. Phone number, if supplied.
+13. Email, if supplied.
+14. Uploaded photographs.
+15. Uploaded PDF documents.
+16. Current status.
+17. Status history.
+18. Assigned department.
+19. Internal notes.
+20. Resolution details.
+
+Preserve the original submitted description. Do not silently edit it.
+
+## 8.4 Image and PDF viewer
+
+Team members must be able to:
+
+- Preview JPG.
+- Preview JPEG.
+- Preview PNG.
+- Open PDFs.
+- Download original photographs.
+- Download original PDFs.
+- Download multiple attachments.
+- See file names and file sizes.
+- See upload timestamps.
+
+Use private storage.
+
+Generate short-lived signed download links only after verifying the user's permission.
+
+Never expose permanent public attachment URLs.
+
+Set configurable upload limits.
+
+Validate actual file signatures and MIME types on the server.
+
+Reject unsupported or dangerous file formats.
+
+## 8.5 Complaint status management
+
+Available statuses:
+
+1. Received.
+2. Under Verification.
+3. Verified.
+4. Forwarded.
+5. Action in Progress.
+6. Solved.
+7. Rejected.
+8. Reopened.
+
+Add a prominent MARK AS SOLVED button.
+
+Before saving a solved status, require:
+- Resolution description.
+- Resolution date.
+- Responsible team member.
+- Optional resolution photograph.
+- Optional resolution PDF.
+
+Ask for confirmation.
+
+Record:
+- Old status.
+- New status.
+- Team member.
+- Timestamp.
+- Resolution details.
+
+Never automatically mark complaints as solved.
+
+## 8.6 Internal notes
+
+Allow team members to add private notes.
+
+Internal notes must never be visible to citizens or public visitors.
+
+## 8.7 Search and filters
+
+Support:
+- Complaint ID.
+- Category.
+- Locality.
+- Date range.
+- Status.
+- Department.
+- Attachment availability.
+
+---
+
+# PART 9: WASTE REQUEST MANAGEMENT
+
+Create a separate private Team Area page for waste requests.
+
+The team must be able to:
+- View OrganicConnect requests.
+- View AnimalWaste Connect requests.
+- Read descriptions.
+- View locations.
+- View quantities.
+- Preview and download attachments.
+- Verify waste suitability.
+- Reject unsuitable requests with reasons.
+- Assign authorised partners.
+- Schedule collection.
+- Record collection.
+- Record processing.
+- Mark requests completed.
+
+Use these statuses:
+
+- Received.
+- Under Review.
+- Verified.
+- Partner Assigned.
+- Collection Scheduled.
+- Collected.
+- Processing.
+- Completed.
+- Rejected.
+
+Record actual actions and timestamps.
+
+Do not claim that waste was collected or processed unless the team records verified information.
+
+---
+
+# PART 10: ABOUT US PAGE
+
+Create a separate About Us page.
+
+Heading:
+ABOUT PUBLIC SETU
+
+Introduction:
+PUBLIC SETU is an independent digital platform designed to make civic problem reporting easier and help connect suitable waste with authorised processing organisations.
+
+Mission:
+Make civic reporting accessible and improve the organisation of information about public problems.
+
+Vision:
+Encourage cleaner surroundings, better civic coordination and responsible waste management.
+
+Objectives:
+- Make civic reporting easier.
+- Organise problems by category and location.
+- Support the review of citizen reports.
+- Help identify responsible organisations.
+- Encourage suitable waste utilisation.
+- Promote environmental awareness.
+
+Add:
+- Our Mission.
+- Our Vision.
+- Our Objectives.
+- Our Main Focus.
+- Why PUBLIC SETU?
+- Project Disclaimer.
+
+Clearly state that PUBLIC SETU is not an official government portal unless formally authorised.
+
+---
+
+# PART 11: HOW IT WORKS PAGE
+
+Create a separate visual process page.
+
+Explain:
+
+1. Identify a civic problem.
+2. Select the correct service.
+3. Submit the details.
+4. Upload supporting documents.
+5. Receive a successful submission acknowledgement.
+6. The authorised team reviews the submission.
+7. The team verifies and identifies the relevant organisation.
+8. The team records genuine progress.
+9. The team records the verified resolution.
+10. The complaint is marked solved.
+
+Create a separate waste process:
+
+1. Register suitable waste.
+2. Team reviews the request.
+3. Verify its suitability.
+4. Identify an authorised processing partner.
+5. Coordinate collection.
+6. Record collection and processing.
+
+Clearly distinguish between recording a complaint inside PUBLIC SETU and officially forwarding it to an external department.
+
+---
+
+# PART 12: VIEW PROBLEM MAP
+
+Create an interactive map using Leaflet and OpenStreetMap.
+
+Features:
+- Category-based markers.
+- Location filters.
+- Map zoom.
+- Marker clustering where useful.
+- General problem locations.
+- Team-only detailed location view.
+
+Public maps must not reveal private complaint information.
+
+Because citizens should not be able to browse submitted complaints, provide a public educational map or generalised, privacy-protected environmental information only if it has been deliberately approved for publication.
+
+All individual complaint locations and details should remain private to the team.
+
+Do not invent coordinates.
+
+Allow manual address entry when GPS is unavailable.
+
+---
+
+# PART 13: CONTACT US PAGE
+
+Create a complete Contact Us page.
+
+Include configurable:
+- Project email.
+- Phone number.
+- Office address.
+- Working hours.
+
+Never invent real contact details.
+
+Contact form:
+- Full name.
+- Email.
+- Subject.
+- Message.
+
+Save submitted messages in the database.
+
+Only authorised team members can read them.
+
+Show an actual confirmation only after successful database submission.
+
+Add a contact message management section in the Team Area.
+
+---
+
+# PART 14: ADDITIONAL PUBLIC PAGES
+
+Create all the following pages with actual content and functionality:
+
+## 14.1 FAQs
+
+Questions about:
+- Citizen login requirements.
+- Complaint submission.
+- Supported files.
+- Privacy.
+- Team review.
+- Waste registration.
+- Complaint resolution.
+- External government integration.
+
+## 14.2 Latest Updates and Announcements
+
+Show notices published by authorised team members.
+
+Team members can:
+- Create announcements.
+- Edit announcements.
+- Publish announcements.
+- Unpublish announcements.
+- Delete announcements.
+
+Only published announcements appear publicly.
+
+## 14.3 Environmental Awareness Centre
+
+Create separate educational sections about:
+- Water conservation.
+- Waste segregation.
+- Recycling.
+- Composting.
+- Biogas.
+- Plastic reduction.
+- Drainage and sanitation awareness.
+- Community cleanliness.
+
+Use informative articles and illustrations.
+
+## 14.4 Suggestions and Feedback
+
+Create a separate feedback form.
+
+Fields:
+- Name, optional.
+- Email, optional.
+- Feedback category.
+- Message.
+- Optional rating.
+
+Store feedback separately from complaints.
+
+## 14.5 Partner With Us
+
+Allow organisations to submit partnership enquiries.
+
+Fields:
+- Organisation name.
+- Organisation type.
+- Contact person.
+- Email.
+- Phone.
+- Address.
+- Services offered.
+- Message.
+- Supporting document, optional.
+
+Applications must be reviewed by the team.
+
+Never automatically list an applicant as an approved partner.
+
+## 14.6 Privacy Policy
+
+Explain:
+- What information is collected.
+- Why information is collected.
+- How attachments are protected.
+- Who can access private submissions.
+- How long records are retained.
+- How citizens can request assistance concerning their information.
+
+## 14.7 Terms and Conditions
+
+Explain:
+- Acceptable use.
+- False or abusive submissions.
+- Service limitations.
+- External department limitations.
+- Waste-processing limitations.
+- Liability and responsibilities.
+
+## 14.8 Accessibility
+
+Provide:
+- Keyboard navigation.
+- Accessible labels.
+- Good contrast.
+- Readable typography.
+- Screen-reader-friendly controls.
+- Responsive layouts.
+
+## 14.9 Sitemap
+
+Show all public website pages.
+
+## 14.10 Technical Support
+
+Provide a separate form for reporting website errors and technical problems.
+
+---
+
+# PART 15: TEAM AREA – COMPLETE ADMINISTRATION
+
+Create a private dashboard with the following independent sections:
+
+1. Overview.
+2. All Complaints.
+3. Pending Complaints.
+4. Verified Complaints.
+5. In-Progress Complaints.
+6. Solved Complaints.
+7. Rejected Complaints.
+8. Waste Requests.
+9. Contact Messages.
+10. Feedback.
+11. Partner Applications.
+12. Announcements.
+13. Department Management.
+14. Processing Partner Management.
+15. Reports and Downloads.
+16. Team Management.
+17. Activity Logs.
+18. Website Settings.
+
+## Reports and downloads
+
+Allow authorised team members to export actual records as:
+
+- PDF.
+- Excel XLSX.
+- CSV.
+
+Provide filters before exporting.
+
+Exports must respect role permissions and must not expose unnecessary personal data.
+
+## Website settings
+
+Allow administrators to update:
+- Website contact information.
+- Project description.
+- Working hours.
+- Logo.
+- Footer details.
+- Announcements.
+- Supported languages.
+- Configurable file-size limits.
+
+---
+
+# PART 16: DATABASE DESIGN
+
+Use PostgreSQL with proper relationships, indexes, constraints and migrations.
+
+Create at least these tables:
+
+1. complaints.
+2. complaint_attachments.
+3. complaint_status_history.
+4. complaint_internal_notes.
+5. waste_requests.
+6. waste_attachments.
+7. waste_collection_history.
+8. departments.
+9. processing_partners.
+10. team_profiles.
+11. contact_messages.
+12. feedback.
+13. partner_applications.
+14. announcements.
+15. notifications.
+16. audit_logs.
+17. website_settings.
+18. awareness_articles.
+
+Each record should have appropriate identifiers and timestamps.
+
+For complaints, include:
+- Unique complaint number.
+- Category.
+- Problem type.
+- Description.
+- Location.
+- Contact information.
+- Status.
+- Assigned department.
+- Submission time.
+
+For attachments, include:
+- Storage path.
+- Original filename.
+- MIME type.
+- File size.
+- Upload time.
+- Related complaint or request.
+
+For status history, include:
+- Previous status.
+- New status.
+- Acting team member.
+- Public-safe status message.
+- Internal note where applicable.
+- Timestamp.
+
+Use appropriate foreign keys.
+
+Use database indexes for frequently searched fields.
+
+---
+
+# PART 17: SECURITY AND PRIVACY
+
+Security is mandatory.
+
+Implement:
+
+- Supabase Row Level Security.
+- Server-side authorisation.
+- Role-based access control.
+- Secure sessions.
+- Login rate limiting.
+- Input validation.
+- XSS protection.
+- SQL injection protection.
+- CSRF protection where applicable.
+- Secure file upload validation.
+- Private storage buckets.
+- Signed download URLs.
+- Audit logs.
+- Spam prevention.
+- CAPTCHA or equivalent protection where appropriate.
+- Secure password handling.
+- Database backups.
+- Error logging.
+
+Public users must only be able to create permitted submissions and access their own submission confirmation.
+
+They must never retrieve complaint records, private files, internal notes or team data.
+
+All team operations must be checked on the server, not merely hidden in the interface.
+
+Do not store administrator passwords in source code.
+
+Do not expose secrets in browser requests or public repositories.
+
+Add a retention and deletion policy for personal information.
+
+---
+
+# PART 18: NOTIFICATIONS
+
+Implement configurable email and SMS notifications.
+
+Possible events:
+- Complaint successfully received.
+- Contact message received.
+- Team action recorded.
+- Waste request received.
+- Collection scheduled.
+
+Notifications to citizens must only be sent when contact information is provided and the relevant provider is configured.
+
+Record:
+- Notification type.
+- Recipient.
+- Provider.
+- Delivery status.
+- Timestamp.
+- Failure reason.
+
+Never claim a notification was sent unless the provider confirms it.
+
+The website must work even when SMS and email services are not configured.
+
+---
+
+# PART 19: MULTILINGUAL SUPPORT
+
+Support English and Hindi.
+
+Translate:
+- Navigation.
+- Headings.
+- Forms.
+- Buttons.
+- Validation messages.
+- Success messages.
+- Status labels.
+- Help pages.
+- FAQs.
+
+The language selector must actually change the interface language.
+
+Do not translate only the homepage.
+
+---
+
+# PART 20: PERFORMANCE AND USER EXPERIENCE
+
+The website must:
+- Load efficiently.
+- Work on slow internet connections.
+- Be mobile-first.
+- Avoid unnecessary large images.
+- Compress uploaded images where appropriate without replacing original attachments.
+- Use pagination.
+- Use lazy loading.
+- Show loading indicators.
+- Show meaningful error messages.
+- Prevent accidental duplicate submissions.
+- Preserve valid form data after recoverable errors.
+- Use accessible forms and navigation.
+
+Implement server-side pagination for large complaint tables.
+
+Use appropriate caching for public static content without caching private complaint information.
+
+---
+
+# PART 21: COMPLETE FUNCTIONAL TESTING
+
+Do not declare the application complete until these tests pass.
+
+### Citizen tests
+
+1. Citizen can open the homepage.
+2. Citizen can open every service page.
+3. Citizen can submit a complaint without logging in.
+4. Citizen can upload a photograph.
+5. Citizen can upload a PDF.
+6. Citizen can submit multiple attachments.
+7. Citizen receives a successful submission message.
+8. Acknowledgement number is generated.
+9. Acknowledgement PDF can be downloaded.
+10. Citizen cannot see submitted complaint records.
+11. Citizen cannot access Team Area data.
+12. Citizen cannot download private attachments.
+13. Feedback form works.
+14. Contact form works.
+15. Partner application form works.
+
+### Team tests
+
+16. Authorised team member can log in.
+17. Unauthorised visitors cannot access Team Area.
+18. Team member can view all submitted complaints.
+19. Team member can read complete citizen descriptions.
+20. Team member can view uploaded images.
+21. Team member can download original images.
+22. Team member can open uploaded PDFs.
+23. Team member can download original PDFs.
+24. Team member can search complaints.
+25. Team member can filter complaints.
+26. Team member can add internal notes.
+27. Team member can assign a department.
+28. Team member can update status.
+29. Team member can mark a complaint solved.
+30. Team member can record resolution details.
+31. Team member can reopen complaints.
+32. Team member can manage waste requests.
+33. Team member can manage contact messages.
+34. Team member can manage feedback.
+35. Team member can manage announcements.
+36. Team member can review partner applications.
+37. Team member can export reports.
+38. Activity logs record administrative actions.
+
+### Security tests
+
+39. Public API cannot retrieve complaint records.
+40. Public API cannot retrieve private attachment URLs.
+41. Private storage is protected.
+42. Unauthorised users cannot change complaint statuses.
+43. Team roles are enforced server-side.
+44. Secrets are not exposed in frontend code.
+45. File upload restrictions work.
+46. Rate limiting and spam protection work.
+
+### General tests
+
+47. Website works on desktop.
+48. Website works on mobile.
+49. Website works on tablets.
+50. All navigation links work.
+51. Hindi and English language switching works.
+52. Database records remain after refreshing the website.
+53. Error handling works.
+54. No buttons are non-functional.
+55. No fake data is shown as real information.
+
+---
+
+# PART 22: DEPLOYMENT AND DELIVERY
+
+Provide:
+
+1. Complete source code.
+2. Functional frontend.
+3. Functional backend.
+4. PostgreSQL database schema.
+5. Database migrations.
+6. Supabase configuration.
+7. Storage configuration.
+8. Team authentication setup.
+9. Environment variable example file.
+10. Deployment instructions.
+11. Domain configuration guidance.
+12. Database backup instructions.
+13. Administrator guide.
+14. Citizen usage guide.
+15. Testing report.
+
+Use a separate development environment for test records.
+
+Do not insert fake complaint records into production.
+
+Provide a secure initial administrator setup process.
+
+Before delivery:
+- Install dependencies.
+- Run database migrations.
+- Run the application.
+- Test all critical workflows.
+- Test security.
+- Test mobile responsiveness.
+- Fix build errors.
+- Fix browser console errors.
+- Verify database persistence.
+- Verify file uploads and downloads.
+- Verify that private records are inaccessible to public users.
+
+If government APIs or department cooperation are unavailable, keep the external integration clearly labelled as pending.
+
+Do not claim direct government integration or actual physical problem resolution without evidence.
+
+---
+
+# FINAL DEVELOPMENT INSTRUCTION
+
+Build the entire PUBLIC SETU application, not just the homepage.
+
+Work systematically through the database, backend, frontend, authentication, storage, service forms, private team dashboard and all supporting pages.
+
+Connect every button and form to its real function.
+
+Use actual database records.
+
+Implement real file storage.
+
+Implement secure team authentication.
+
+Test the complete application from citizen submission through team review and verified resolution.
+
+If something cannot be completed because an external credential, service or authorisation is missing, clearly identify the limitation and provide the exact setup instructions.
+
+The final application must be secure, professional, responsive, accessible, maintainable and genuinely usable in real-world testing.

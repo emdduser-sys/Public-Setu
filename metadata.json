@@ -1,0 +1,6 @@
+{
+  "name": "PUBLIC SETU",
+  "description": "Identify. Register. Connect. Resolve. A Smart Public Grievance and Civic Solutions Network connecting citizens, civic services, authorised organisations and waste-processing facilities.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
